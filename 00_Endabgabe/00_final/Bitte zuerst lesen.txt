@@ -1,0 +1,9 @@
+Klinik und Wiederverwendung – Website starten
+
+Den gesamten Ordner 00_final gemeinsam kopieren oder als ZIP weitergeben und vollständig entpacken. Die Unterordner müssen nebeneinander liegen.
+
+Windows: „Endabgabe öffnen.bat“ doppelklicken. Voraussetzung ist Python 3 mit dem Befehl python. Der Browser öffnet die Fallstudie. Das Serverfenster während der Nutzung geöffnet lassen.
+
+macOS / Linux: Im Terminal in den Ordner 00_final wechseln und python3 Endabgabe-starten.py ausführen. Falls sich der Browser nicht automatisch öffnet, die im Terminal ausgegebene Adresse aufrufen.
+
+Zum Beenden das Serverfenster schließen oder im Terminal Strg+C drücken. Für die 3D-Ansichten einen aktuellen Browser mit WebGL verwenden.
